@@ -49,6 +49,17 @@ Section 18 in `docs/frame-logs.md`: a frame log for each of the ten videos,
 with the measured times, positions and speeds. 18k lists every value that the
 prompt tokens must take from the logs.
 
+## Watch the videos, do not only read the logs
+
+The ten reference videos are in `media/` in this repo. Use them.
+
+- A log is one reading of a frame. If a number looks wrong, open the video and
+  measure the frame again with the method below.
+- Watch a whole video before you build its page, so you see what moves and what
+  stays still.
+- Check any motion on the device against the video, frame by frame, at 60 fps.
+- The same videos also sit in `jaxenisr/vianiumLoL` at the root, as a backup.
+
 ## How the numbers were measured
 
 Repeat this when a number is in doubt. Do not guess.
@@ -78,8 +89,3 @@ Repeat this when a number is in doubt. Do not guess.
   widgets (splash, text field, keyboard).
 - No device and no emulator are available in the cloud. A visual or motion
   check needs the user's phone and a screen recording.
-
-## Where the videos are
-
-Ten videos, 480 x 800, 30 fps, in the private repo `jaxenisr/vianiumLoL` at the
-root. The logs name them by file name.
