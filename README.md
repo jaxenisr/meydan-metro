@@ -7,13 +7,15 @@ This repo holds the design first. Code comes next.
 
 ## Read in this order
 
-1. `docs/metro-ui-prompt.md`: the build prompt. Rules, sizes, motion tokens,
+1. `docs/context.md`: what the project is, what is decided, what is still open,
+   and how the numbers were measured. Read this first.
+2. `docs/metro-ui-prompt.md`: the build prompt. Rules, sizes, motion tokens,
    widgets, pages, the checklist.
-2. `docs/frame-logs.md`: section 18 of the prompt. One log for each of the ten
+3. `docs/frame-logs.md`: section 18 of the prompt. One log for each of the ten
    reference videos, with the measured times and positions.
 
-Where the two disagree, the frame log wins and the prompt token takes the
-measured value. Section 18k lists every such case.
+Where the prompt and a frame log disagree, the log wins and the prompt token
+takes the measured value. Section 18k lists every such case.
 
 ## The reference videos
 
